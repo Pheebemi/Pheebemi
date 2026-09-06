@@ -1,91 +1,46 @@
-# 👋 Hi, I'm @Pheebemi
+# Lemuel Emmanuel — @Pheebemi
 
-## 🎯 About Me
-I'm a full-stack developer passionate about building scalable applications and databases. I love creating innovative solutions with modern technologies.
+**Full-Stack Developer & AI Product Engineer**, based in Nigeria.
 
-- 👀 **Interested in:** Building robust apps and database architecture
-- 🌱 **Currently learning:** JavaScript, Node.js, React Native, TypeScript, Python, Rails
-- 💞️ **Looking to collaborate on:** Chat apps, LMS platforms, and full-stack projects
-- 📫 **How to reach me:** 
-  - Email: Lemuelemmanuel29@gmail.com
-  - Phone: +2349071067172
+B.Eng in Agricultural Engineering (University of Maiduguri) turned software engineer. I build production systems across e-commerce, healthcare, education, and civic tech — and increasingly, I ship AI as a core part of the product, not a bolted-on feature.
+
+- 🌍 Portfolio: [pheedev.online](https://pheedev.online)
+- 📫 Email: lemuelemmanuel29@gmail.com
+- 💬 Open to work on AI-native products, LMS/EdTech, and fintech
 
 ---
 
-## 🛠️ Tech Stack
+## What I work with
 
-### Frontend
-- **Languages:** JavaScript, TypeScript, HTML
-- **Frameworks:** React Native, Astro
-- **Styling:** CSS
+**Languages** — JavaScript, TypeScript, Python, Ruby
 
-### Backend
-- **Languages:** JavaScript, TypeScript, Python, Ruby
-- **Frameworks:** Node.js, Express, Rails
-- **Databases:** MongoDB, PostgreSQL
+**Frontend** — React, Next.js, React Native / Expo, Tailwind CSS
 
-### Other
-- **Tools & Platforms:** Git, GitHub, Docker
+**Backend** — Django + DRF, Ruby on Rails, Node.js
+
+**AI** — Google Gemini, PlantNet, Hugging Face — vision diagnostics, batch extraction, conversational agents, with graceful fallbacks when no key is available
+
+**Data & Infra** — PostgreSQL, MongoDB, Docker, CI/CD, Vercel
 
 ---
 
-## 🚀 Featured Projects
+## Featured work
 
-### 💬 Chat & Messaging
-- [chatroom](https://github.com/Pheebemi/chatroom) - Real-time chat application
+A curated selection — full write-ups on [my portfolio](https://pheedev.online).
 
-### 📚 Learning Management Systems
-- [raddai-lms](https://github.com/Pheebemi/raddai-lms) - Learning management system
-- [sit-technologies-lms-frontend](https://github.com/Pheebemi/sit-technologies-lms-frontend) - LMS Frontend
-- [lms_backend](https://github.com/Pheebemi/lms_backend) - LMS Backend
-- [lms_backend_sit](https://github.com/Pheebemi/lms_backend_sit) - SIT LMS Backend
+**AI products**
+- [AgriScan](https://github.com/Pheebemi/agri-backend) — a farmer photographs a crop leaf; a chained AI pipeline (Gemini, PlantNet, Hugging Face) diagnoses the disease and returns a treatment plan
+- [Jenjo AI](https://github.com/Pheebemi/dza-backend) — an AI tutor for Jenjo, the language of the Dza people of Taraba State, built on a custom-trained dataset
+- [Taraba Agent Tracker](https://github.com/Pheebemi/agent-backend) — Gemini batch-extracts names, phone numbers, and photos from scanned polling-unit sheets in a single pass
+- [Jamaa](https://github.com/Pheebemi/jamaa-mobile) — offline-first case management for humanitarian field workers, with AI case analysis that syncs once connectivity returns
 
-### 🎓 Educational Platforms
-- [lake-view-college-pro](https://github.com/Pheebemi/lake-view-college-pro) - College management platform
-- [election-frontend](https://github.com/Pheebemi/election-frontend) - Election system frontend
-- [election-backend](https://github.com/Pheebemi/election-backend) - Election system backend
-
-### 🛍️ E-Commerce & Shopping
-- [shopDesk](https://github.com/Pheebemi/shopDesk) - Shopping platform
-- [darra](https://github.com/Pheebemi/darra) - E-commerce application
-- [darra-backend](https://github.com/Pheebemi/darra-backend) - E-commerce backend
-
-### 🌐 Web & Mobile Applications
-- [jalingo-website](https://github.com/Pheebemi/jalingo-website) - Jalingo website
-- [yoo](https://github.com/Pheebemi/yoo) - Mobile application
-- [yoo-main](https://github.com/Pheebemi/yoo-main) - Main yoo application
-- [sharpay](https://github.com/Pheebemi/sharpay) - Payment/Finance app
-- [algaddaftech](https://github.com/Pheebemi/algaddaftech) - Tech platform
-
-### 🤖 AI & Advanced Projects
-- [Pheebemi-AI](https://github.com/Pheebemi/Pheebemi-AI) - AI project
-- [AI](https://github.com/Pheebemi/AI) - Artificial intelligence experiments
-- [fly-drone](https://github.com/Pheebemi/fly-drone) - Drone control system
-- [coastj](https://github.com/Pheebemi/coastj) - Advanced application
-
-### 💼 Business & Enterprise
-- [jhaytermax-frontend](https://github.com/Pheebemi/jhaytermax-frontend) - Business platform frontend
-- [sittech](https://github.com/Pheebemi/sittech) - SIT Tech platform
-- [dza-backend](https://github.com/Pheebemi/dza-backend) - DZA backend
-- [dannys-backend](https://github.com/Pheebemi/dannys-backend) - Danny's backend service
-- [hausa-dev](https://github.com/Pheebemi/hausa-dev) - Hausa dev project
-
-### 🎨 Design & Creative
-- [watermark-frontend](https://github.com/Pheebemi/watermark-frontend) - Watermark application
-- [html](https://github.com/Pheebemi/html) - HTML projects
-
-### 🐍 Python & Learning
-- [py-class](https://github.com/Pheebemi/py-class) - Python learning materials
-- [apc1](https://github.com/Pheebemi/apc1) - Programming course
+**Platforms & systems**
+- [Raddai LMS](https://github.com/Pheebemi/raddai-lms) — multi-role learning management system with JWT auth and financial modules
+- [Election Portal — Taraba](https://github.com/Pheebemi/election-backend) — election data management across LGA/Ward/Polling Unit hierarchies with real-time result aggregation
+- [Jhaytermax E-commerce](https://github.com/Pheebemi/jhaytermax-backend) — full-stack storefront with Flutterwave payments and location-based delivery pricing
+- [Dannys Wellness Clinic](https://github.com/Pheebemi/dannys-backend) — multi-role healthcare management (Doctor, Nurse, Pharmacist, Lab Tech)
+- [Thrive Library](https://github.com/chrisehlee/thrive-library) — Rails library management system with RSpec coverage and CI/CD
 
 ---
 
-## 📊 Repository Stats
-**Total Repositories:** 30+ active projects spanning full-stack development
-
----
-
-<!---
-Pheebemi/Pheebemi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Reach out via [my portfolio contact form](https://pheedev.online) or email — always happy to talk shop.
