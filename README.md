@@ -39,7 +39,7 @@ A curated selection — full write-ups on [my portfolio](https://pheedev.online)
 - [Election Portal — Taraba](https://github.com/Pheebemi/election-backend) — election data management across LGA/Ward/Polling Unit hierarchies with real-time result aggregation
 - [Jhaytermax E-commerce](https://github.com/Pheebemi/jhaytermax-backend) — full-stack storefront with Flutterwave payments and location-based delivery pricing
 - [Dannys Wellness Clinic](https://github.com/Pheebemi/dannys-backend) — multi-role healthcare management (Doctor, Nurse, Pharmacist, Lab Tech)
-- [Thrive Library](https://github.com/chrisehlee/thrive-library) — Rails library management system with RSpec coverage and CI/CD
+- Thrive Library — Rails library management system with RSpec coverage and CI/CD
 
 ---
 
