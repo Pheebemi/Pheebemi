@@ -35,7 +35,7 @@ A curated selection — full write-ups on [my portfolio](https://pheedev.online)
 - [Jamaa](https://github.com/Pheebemi/jamaa-mobile) — offline-first case management for humanitarian field workers, with AI case analysis that syncs once connectivity returns
 
 **Platforms & systems**
-- [Raddai LMS](https://github.com/Pheebemi/raddai-lms) — multi-role learning management system with JWT auth and financial modules
+- [Laazeere Academy](https://laazeereacademy.com) — website and portal for a school in Jalingo: online admissions, plus results, attendance and fees for students, parents and staff ([code](https://github.com/Pheebemi/raddai-lms))
 - [Election Portal — Taraba](https://github.com/Pheebemi/election-backend) — election data management across LGA/Ward/Polling Unit hierarchies with real-time result aggregation
 - [Jhaytermax E-commerce](https://github.com/Pheebemi/jhaytermax-backend) — full-stack storefront with Flutterwave payments and location-based delivery pricing
 - [Dannys Wellness Clinic](https://github.com/Pheebemi/dannys-backend) — multi-role healthcare management (Doctor, Nurse, Pharmacist, Lab Tech)
